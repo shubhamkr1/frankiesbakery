@@ -24,6 +24,7 @@ const getPageFromHash = () => {
 
 // Parse product-id=quantity pairs out of the hash query string, e.g.
 // #/checkout?BD-001=2&CK-006=1&BR-009=3
+// some comment
 const parseCartFromHash = () => {
   const hash = window.location.hash.replace(/^#/, "");
   const queryIndex = hash.indexOf("?");
